@@ -249,9 +249,15 @@ pip install --upgrade streamlit pandas numpy scikit-learn
 
 This project is provided as-is for educational and research purposes.
 
-## Author
+## Developer
 
-Data Science Project - Electricity Theft Detection System
+**Lakshya Garg**
+
+Aspiring AI Engineer passionate about RAG, Deep Learning, Data Analytics, Machine Learning, and AI-driven solutions.
+
+- 🐙 GitHub: https://github.com/Lakshyagaarg
+- 💼 LinkedIn: https://www.linkedin.com/in/lakshya-garg-a43b672b3/
+- 📧 Email: lakshya.garg5785@gmail.com
 
 ## Contact & Support
 
@@ -261,4 +267,4 @@ For questions or issues, please refer to the project documentation or conduct fu
 
 **Last Updated**: February 2026
 
-**Version**: 1.0
+**Version**: 2.0
